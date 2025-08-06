@@ -1,0 +1,17 @@
+{
+  "name": "elm-window-cleaning",
+  "version": "1.0.0",
+  "description": "E.L.M. Window Cleaning - Professional window, pressure & gutter cleaning services",
+  "main": "index.html",
+  "scripts": {
+    "dev": "npx serve . -p 3000",
+    "start": "npx serve . -p 3000",
+    "build": "echo 'Build complete - static files ready'"
+  },
+  "keywords": ["window-cleaning", "pressure-washing", "gutter-cleaning"],
+  "author": "E.L.M. Window Cleaning",
+  "license": "ISC",
+  "devDependencies": {
+    "serve": "^14.2.1"
+  }
+}
